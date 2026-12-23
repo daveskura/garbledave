@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "garbledave_package"
-version = "1.0.0"
+version = "1.0.1"
 authors = [
   { name="Dave Skura", email="dskura@gmail.com" },
 ]
@@ -21,4 +21,4 @@ classifiers = [
 
 [project.urls]
 "Homepage" = "https://github.com/daveskura/garble"
-"Author Linkedin" = "https://www.linkedin.com/in/2166883"
+"Author Linkedin" = "https://www.linkedin.com/in/daveskura"
