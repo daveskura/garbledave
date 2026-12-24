@@ -33,15 +33,13 @@ _REVERSE = str.maketrans(
 class garbledave:
 	"""Apply and reverse GarbleDave's character rotation."""
 
-	@staticmethod
-	def garbleit(prm: str) -> str:
+	def garbleit(self, prm: str) -> str:
 		"""Rotate ASCII letters and digits forward by one position."""
 		if not isinstance(prm, str):
 			raise TypeError("garbleit() requires a string")
 		return prm.translate(_FORWARD)
 
-	@staticmethod
-	def ungarbleit(prm: str) -> str:
+	def ungarbleit(self, prm: str) -> str:
 		"""Reverse a GarbleDave character rotation."""
 		if not isinstance(prm, str):
 			raise TypeError("ungarbleit() requires a string")
