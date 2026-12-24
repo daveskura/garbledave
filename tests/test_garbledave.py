@@ -47,9 +47,9 @@ class TestGarbleDave(unittest.TestCase):
 		self.assertEqual(garbledave().garbleit("abc"), "bcd")
 		self.assertEqual(GarbleDave().garbleit("abc"), "bcd")
 
-	def test_methods_can_be_called_on_class(self):
-		self.assertEqual(garbledave.garbleit("abc"), "bcd")
-		self.assertEqual(garbledave.ungarbleit("bcd"), "abc")
+	def test_original_instance_method_interface(self):
+		self.assertEqual(self.cipher.garbleit("abc"), "bcd")
+		self.assertEqual(self.cipher.ungarbleit("bcd"), "abc")
 
 	def test_non_strings_raise_type_error(self):
 		for value in (None, 123, 12.5, [], {}):
