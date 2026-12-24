@@ -56,10 +56,19 @@ The reverse operation applies the inverse mapping.
 
 The test suite uses Python's built-in `unittest` module; no test framework is required.
 
-Run from the repository root:
+Run from the repository root.
+
+**Windows PowerShell:**
+
+```powershell
+$env:PYTHONPATH = "src"
+python -m unittest discover -s tests -v
+```
+
+**Linux / macOS:**
 
 ```bash
-python -m unittest discover -s tests -v
+PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
 ## License
